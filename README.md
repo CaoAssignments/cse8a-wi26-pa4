@@ -75,6 +75,7 @@ For this assignment, directly calling existing library functions (i.e. `numpy.me
 compute_median([75, 80, 85])  # 80
 compute_median([75, 85]) # 80
 compute_median([]) # None
+compute_median([75, 81, 61, 90, 85, 70, 95]) #81
 ```
 
 ---
