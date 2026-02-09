@@ -65,6 +65,10 @@ def compute_median(temperatures):
     # If even length: return average of two middle elements
 ```
 
+For sorting the list, you can use `sorted` or `.sort()`, for more information, see https://github.com/CaoAssignments/cse8a-wi26-pa4/blob/main/PA4%20Lab.md#part-1-sorting-a-list
+
+For this assignment, directly calling existing library functions (i.e. `numpy.median`) is not allowed.
+
 ### Part 2.3 Examples
 
 ```python
@@ -79,7 +83,7 @@ compute_median([]) # None
 
 ### Part 3.1 Task Description
 
-Write a function `compute_standard_deviation(temperatures)` that returns the **population standard deviation** of the list.
+We want to compute the standard deviation of the San Diego temperature data to understand how variable the weather can be. Write a function `compute_standard_deviation(temperatures)` that returns the **population standard deviation** of the input list of temperatures.
 
 In simple terms: first compute the **mean** (average value). Then, for each temperature, measure how far it is from the mean, square that distance, and average those squared distances (divide by `n`) to compute the **variance**. Finally, take the square root (hint: use `**0.5`) of that average to get the **standard deviation**.
 
@@ -119,9 +123,12 @@ def compute_standard_deviation(temperatures):
 
     # Compute the variance (average of squared differences)
 
-    # Return the square root of variance (You can use ** 0.5)
+    # Return the square root of variance
 ```
 
+For computing the square root of a number `n`, you can use `math.sqrt(n)` or `n**0.5`.
+
+For this assignment, directly calling existing library functions (i.e. `numpy.std`) is not allowed.
 
 ### Part 3.3 Examples
 
@@ -168,6 +175,8 @@ def longest_consecutive_sequence(temperatures, threshold):
     # Return the maximum streak length
 ```
 
+To keep track of the maximum streak length seen so far, you can use an `if` check or a `max()` call.
+
 ### Part 4.3 Examples
 
 ```python
@@ -200,6 +209,7 @@ This PA uses **20 test cases total**:
 - 5 tests for `compute_median` (25 points)
 - 5 tests for `compute_standard_deviation` (25 points)
 - 10 tests for `longest_consecutive_sequence` (50 points)
+- Each function will have one hidden test (5 points each)
 
 If you fail a test case, Gradescope feedback may show:
 - The test name
